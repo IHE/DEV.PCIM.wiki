@@ -1,5 +1,5 @@
-# IHE International PCIM Committee Meeting
-## September 18, 2025 11:00 AM Central Time
+# IHE International PCIM Committee Meeting Notes
+[September 18, 2025 11:00 AM Central Time](https://github.com/IHE/DEV.PCIM/MeetingNotes202509181100)
 
 ### Attendees
 Tom Kowalzyck, Al Engelbert, Jacob Braschler, Chris Matthes, Eldon Metz
