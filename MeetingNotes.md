@@ -1,4 +1,5 @@
 # IHE International PCIM Committee Meeting Notes
+* [June 18, 2026 11:00 AM Central Time](https://github.com/IHE/DEV.PCIM/wiki/MeetingNotes202606181100)
 * [June 4, 2026 11:00 AM Central Time](https://github.com/IHE/DEV.PCIM/wiki/MeetingNotes202606041100)
 * [May 28, 2026 11:00 AM Central Time](https://github.com/IHE/DEV.PCIM/wiki/MeetingNotes202605281100)
 * [May 21, 2026 11:00 AM Central Time](https://github.com/IHE/DEV.PCIM/wiki/MeetingNotes202605211100)
